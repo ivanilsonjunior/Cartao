@@ -1,0 +1,5 @@
+wifi_ssid = 'SSID-DA-SUA_REDE'
+wifi_password = 'SENHA-DA-SUA-REDE'
+mqtt_server = b'mqtt.iot.natal.br'
+mqtt_username = b'usuario_mqtt'
+mqtt_password = b'senha_mqtt'
